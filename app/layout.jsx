@@ -1,6 +1,7 @@
 "use client";
 
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 
 export default function RootLayout({ children }) {
   return (
@@ -9,7 +10,10 @@ export default function RootLayout({ children }) {
         <title>Wekeza - SACCOs Management Platform</title>
         <meta name="description" content="Manage your SACCOs" />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
